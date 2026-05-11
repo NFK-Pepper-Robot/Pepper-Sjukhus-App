@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Animation xar_version="2.0">
+  <ActuatorList>
+    <Actuator name="RShoulderPitch" range="[-2.0857, 2.0857]" offsetValue="0.0">
+      <Keys>
+        <Key frame="1" value="1.5"/>
+        <Key frame="15" value="-0.5"/>
+        <Key frame="30" value="1.5"/>
+      </Keys>
+    </Actuator>
+  </ActuatorList>
+</Animation>

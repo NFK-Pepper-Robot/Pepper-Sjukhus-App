@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Animation xar_version="2.0">
+  <ActuatorList>
+    <Actuator name="HeadPitch" range="[-0.7068, 0.4451]" offsetValue="0.0">
+      <Keys>
+        <Key frame="1" value="0.0"/>
+        <Key frame="15" value="0.4"/>
+        <Key frame="30" value="0.0"/>
+      </Keys>
+    </Actuator>
+  </ActuatorList>
+</Animation>
